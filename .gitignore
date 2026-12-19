@@ -1,0 +1,12 @@
+# Compiled object files
+*.o
+
+# Executable files
+test_runner
+inventory
+
+# macOS system files
+.DS_Store
+
+# Debug files
+*.dSYM/
